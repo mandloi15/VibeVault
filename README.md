@@ -207,7 +207,8 @@ This project is currently unlicensed. Add a license file (`LICENSE`) if you want
 
 ## Contact / Author
 
-Kratik Mandloi — (update with your email or social links)
+Kratik Mandloi 
+
 
 ---
 
